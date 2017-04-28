@@ -7,7 +7,7 @@ Currently in Holodeck we have the following sensors:
 * [UCameraSensorArray2D](#ucamerasensorarray2d) - small camera sensors that can be attached to agents
 * [UIMUSensor](#uimusensor) - an 'inertial measurement unit' which measures forces and angular rates
 * [UJointRotationSensor](#ujointrotationsensor) - a sensor for the Android agent which returns the rotations of all joints
-* [UOrientationSensor](#uorientationsensor) - 
+* [UOrientationSensor](#uorientationsensor) - a sensor which gives forward, right, and up vectors for a static mesh
 * [UPressureSensor](#upressuresensor) - a sensor which returns the location that an agent is touching something
 * [URelativeSkeletalPositionSensor](#urelativeskeletalpositionsensor) - 
 
@@ -94,3 +94,21 @@ ball_r_swing1, ball_r_twist]
 shape=[79,]
 ```
 To access this sensor from python, add "JointRotationSensor" to the state_sensors.
+
+## UOrientationSensor
+UOrientationSensor gets the forward, right, and up vector for whatever element it is attached to.
+MUST be attached to a static mesh.
+Returns a 2D numpy array of:
+```
+[[forward_x, forward_y, forward_z],
+[right_x, right_y, right_z],
+[up_x, up_y, up_z]]
+Shape = [3, 3]
+```
+To access this sensor from python, add "OrientationSensor" to the state_sensors.
+
+## UPressureSensor
+Currently only supported for Android.
+Returns a JSON string which contains hit components
+
+## URelativeSkeletalPositionSensor
