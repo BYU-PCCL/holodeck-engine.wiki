@@ -2,14 +2,14 @@
 
 ## Types
 Currently in Holodeck we have the following sensors:
-* [UHolodeckSensor](#UHolodeckSensor) - abstract base class for sensors in holodeck
-* [UHolodeckViewportClientPublisher](UHolodeckViewportClientPublisher) - publishes data from the main camera
-* [UCameraSensorArray2D](UCameraSensorArray2D) - small camera sensors that can be attached to agents
-* [UIMUSensor](UIMUSensor) - an 'inertial measurement unit' which measures forces and angular rates
-* [UJointRotationSensor](UJointRotationSensor) - a sensor for the Android agent which returns the rotations of all joints
-* [UOrientationSensor](UOrientationSensor) - 
-* [UPressureSensor](UPressureSensor) - a sensor which returns the location that an agent is touching something
-* [URelativeSkeletalPositionSensor](URelativeSkeletalPositionSensor) - 
+* [UHolodeckSensor](#uholodecksensor) - abstract base class for sensors in holodeck
+* [UHolodeckViewportClientPublisher](uholodeckviewportclientpublisher)- publishes data from the main camera
+* [UCameraSensorArray2D](ucamerasensorarray2d) - small camera sensors that can be attached to agents
+* [UIMUSensor](uimusensor) - an 'inertial measurement unit' which measures forces and angular rates
+* [UJointRotationSensor](ujointrotationsensor) - a sensor for the Android agent which returns the rotations of all joints
+* [UOrientationSensor](uorientationsensor) - 
+* [UPressureSensor](upressuresensor) - a sensor which returns the location that an agent is touching something
+* [URelativeSkeletalPositionSensor](urelativeskeletalpositionsensor) - 
 
 ## UHolodeckSensor
 UHolodeckSensor is the abstract base class for all other sensors.
