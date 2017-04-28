@@ -42,7 +42,8 @@ To access this sensor from python, add "IMUSensor" to the state_sensors.
 ## UJointRotationSensor
 Only supported for the android agent.
 Gets the rotation of each join in the android in the following order:
-```[head_swing1, head_twist, head_swing2,
+```
+[head_swing1, head_twist, head_swing2,
 neck_01_swing1,
 spine_02_swing1, spine_02_twist,
 spine_01_swing1, spine_01_twist, spine_01_swing2,
@@ -86,9 +87,10 @@ thigh_l_swing1, thigh_l_twist, thigh_l_swing2,
 calf_l_swing1,
 foot_l_swing1, foot_l_swing2,
 ball_l_swing1, ball_l_twist,
+thigh_r_swing1, thigh_r_twist, thigh_r_swing2,
 calf_r_swing1,
 foot_r_swing1, foot_r_swing2,
-ball_r_swing1, ball_r_twist,]
+ball_r_swing1, ball_r_twist]
 shape=[79,]
 ```
 To access this sensor from python, add "JointRotationSensor" to the state_sensors.
