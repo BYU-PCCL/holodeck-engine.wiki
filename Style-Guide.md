@@ -19,8 +19,8 @@ This style guide is an adapted version of the [UE4 Coding Standard](https://docs
 * Method names are verbs that describe the method's effect, or describe the return value of a method that has no effect.
 * Constants are upper case words separated with underscores. For example, MAX_YAW_RATE or FILE_PATH
 
-# Classes
-* Curly braces start on the same line as the class definition. For example:
+# Code Blocks
+* Curly braces start on the same line as the code block. This is true for classes, functions, and so on. For example:
 ```
 class Holodeck_API HolodeckSharedMemory {
 ...
