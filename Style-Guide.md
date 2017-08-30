@@ -24,6 +24,7 @@ This style guide is an adapted version of the [UE4 Coding Standard](https://docs
 * Use comments to explain why the code is written the way it is where necessary.
 * Do not comment bad code, rewrite it.
 * Use JavaDoc style for commenting classes. See [UE4 Coding Standard](https://docs.unrealengine.com/latest/INT/Programming/Development/CodingStandard/)
+* Where necessary, leave todos in the code. For example: `// TODO(josh) : Comment explaining the TODO`
 
 # Keywords
 * Use nullptr over NULL macro.
