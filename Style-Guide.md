@@ -25,7 +25,7 @@ This style guide is an adapted version of the [UE4 Coding Standard](https://docs
 * The next section are any c/c++ std library headers e.g. `#include <string>`
 * The final section should be all UE related headers and project class headers.
 * The final include must be the generated.h header.
-* All sections are broken with a blank line, and all headers within their sections should be alphabetical.
+* All sections are broken with a blank line, and all includes within their sections should be alphabetical.
 
 # Code Blocks
 * Curly braces start on the same line as the code block. This is true for classes, functions, and so on. For example:
