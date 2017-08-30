@@ -42,3 +42,7 @@ class Holodeck_API HolodeckSharedMemory {
 # Pointers
 * Use of unique_ptr is strongly encouraged. One object should own the pointer, and other classes may also hold the pointer. If another class has a pointer to the object but it isn't owned, there should be a "not owned" comment in the .h file.
 * Do not use shared_ptr. Instead, use unique_ptr for the owner, and the other can have a regular pointer but doesn't own the object.
+
+# Whitespace
+* Use tab for indents within code blocks.
+* Files should all end with exactly one blank line.
