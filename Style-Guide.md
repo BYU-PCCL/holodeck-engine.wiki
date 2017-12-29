@@ -54,3 +54,4 @@ class Holodeck_API HolodeckSharedMemory {
 # Whitespace
 * Use tab for indents within code blocks.
 * Files should all end with exactly one blank line.
+* There should be one blank line between functions.
