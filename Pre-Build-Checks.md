@@ -1,0 +1,10 @@
+Before building a binary for use run the following checks:
+
+* Each map is in the project with the appropriate name.
+* The correct agent is in each map.
+  * The agent has all the correct sensors on it and all the sensors are on.
+  * The agent has the appropriate controller.
+* The correct task is in each map with the correct references.
+* The Agent Follower is in the world with the main player controlling it.
+* Holodeck is set to on in the HolodeckGameModeBlueprint.
+* The viewport is the HolodeckViewportClient.
