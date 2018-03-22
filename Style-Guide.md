@@ -34,6 +34,17 @@ class Holodeck_API HolodeckSharedMemory {
 ...
 };
 ```
+* If else blocks should continue directly one from each other:
+```
+if {
+...
+} else {
+...
+}
+```
+* Prefer no curly braces for one line code block, except when:
+  * Adding curly braces makes the code more readable.
+  * Previous related blocks used curly braces (as in the if else case above)
 
 # Comments
 * Have a larger emphasis on self-documenting code over comments.
