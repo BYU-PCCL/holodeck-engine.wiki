@@ -7,9 +7,12 @@ Currently in Holodeck we have the following sensors:
 * [UCameraSensorArray2D](#ucamerasensorarray2d) - small camera sensors that can be attached to agents
 * [UIMUSensor](#uimusensor) - an 'inertial measurement unit' which measures forces and angular rates
 * [UJointRotationSensor](#ujointrotationsensor) - a sensor for the Android agent which returns the rotations of all joints
+* [ULocationSensor](#ulocationsensor) - a sensor that returns the location in XYZ of the agent it is attached to. 
 * [UOrientationSensor](#uorientationsensor) - a sensor which gives forward, right, and up vectors for a static mesh
 * [UPressureSensor](#upressuresensor) - a sensor which returns the location that an agent is touching something
-* [URelativeSkeletalPositionSensor](#urelativeskeletalpositionsensor) - 
+* [URelativeSkeletalPositionSensor](#urelativeskeletalpositionsensor) -  a sensor that gets the position of each bone as a quaternion.
+* [URotationSensor](#urotationsensor) - a sensor that returns the pitch, roll, and yaw of the agent.
+* [UVelocitySensor](#uvelocitysensor) - a sensor which retrieves the relative velocity to the world for the agent.
 
 ## UHolodeckSensor
 UHolodeckSensor is the abstract base class for all other sensors.
