@@ -12,7 +12,7 @@ Currently in Holodeck we have the following sensors:
 * [UOrientationSensor](#uorientationsensor) - a sensor which gives forward, right, and up vectors for a static mesh
 * [UPressureSensor](#upressuresensor) - a sensor which returns the location that an agent is touching something
 * [URelativeSkeletalPositionSensor](#urelativeskeletalpositionsensor) -  a sensor that gets the position of each bone as a quaternion.
-* [URotationSensor](#urotationsensor) - a sensor that returns the pitch, roll, and yaw of the agent.
+* [URotationSensor](#urotationsensor) - a sensor that returns the roll, pitch, and yaw of the agent.
 * [UVelocitySensor](#uvelocitysensor) - a sensor which retrieves the relative velocity to the world for the agent.
 
 ## UHolodeckSensor
@@ -42,6 +42,7 @@ To access this sensor from python, add "CameraSensorArray2D" to the state_sensor
 
 ## UCollisionSensor
 This sensor reports if the agent is currently in contact with any other object. It reports true if so and false if not.
+
 To access it from the python binding, add "CollisionSensor" to the state_sensors.
 
 ## UIMUSensor
@@ -108,7 +109,8 @@ To access this sensor from python, add "JointRotationSensor" to the state_sensor
 
 ## ULocationSensor
 ULocationSensor gets the position of the agent in Unreal's left-handed X,Y,Z coordinate frame. The units are in meters. The actual sensor only works when attached to an AHolodeckAgent. 
-The numpy array it returns looks like this: ```[X,Y,Z]```
+The numpy array it returns looks like this: ```[X,Y,Z]```.
+
 To access it from the python binding, add "LocationSensor" to the state_sensors. 
 
 ## UOrientationSensor
@@ -135,8 +137,10 @@ To use in python, add "RelativeSkeletalPositionSensor" to the state_sensors
 
 ## URotationSensor
 This sensor returns the current rotation in a numpy array: `[Roll, Pitch, Yaw]`. The measurements are given in radians.
+
 To access this sensor from the python binding, add "RotationSensor" to the state_sensors. 
 
 ## UVelocitySensor
 This sensor returns the velocity of the agent, with coordinate frames respecting the agent, and velocity relative to the world. The measurements are in m/s. The returned numpy array looks like this: `[X,Y,Z]`.
+
 To access this sensor from the python binding, add "VelocitySensor" to the state_sensors. 
