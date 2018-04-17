@@ -5,6 +5,7 @@ Currently in Holodeck we have the following sensors:
 * [UHolodeckSensor](#uholodecksensor) - abstract base class for sensors in holodeck
 * [UHolodeckViewportClientPublisher](#uholodeckviewportclientpublisher)- publishes data from the main camera
 * [UCameraSensorArray2D](#ucamerasensorarray2d) - small camera sensors that can be attached to agents
+* [UCollisionSensor](#ucollisionsensor) - reports if the agent is colliding with any other object.
 * [UIMUSensor](#uimusensor) - an 'inertial measurement unit' which measures forces and angular rates
 * [UJointRotationSensor](#ujointrotationsensor) - a sensor for the Android agent which returns the rotations of all joints
 * [ULocationSensor](#ulocationsensor) - a sensor that returns the location in XYZ of the agent it is attached to. 
@@ -38,6 +39,10 @@ This is a sensor that can be added to an agent to capture multiple points of vie
 Each SceneCaptureComponent should be constrained to capture 256x256 RGB images only, until further updates can be made.
 
 To access this sensor from python, add "CameraSensorArray2D" to the state_sensors. This will return a list containing 256x256x3 numpy arrays for each SceneCaptureComponent.
+
+## UCollisionSensor
+This sensor reports if the agent is currently in contact with any other object. It reports true if so and false if not.
+To access it from the python binding, add "CollisionSensor" to the state_sensors.
 
 ## UIMUSensor
 An intertial measurement unit.
@@ -101,6 +106,11 @@ shape=[79,]
 ```
 To access this sensor from python, add "JointRotationSensor" to the state_sensors.
 
+## ULocationSensor
+ULocationSensor gets the position of the agent in Unreal's left-handed X,Y,Z coordinate frame. The units are in meters. The actual sensor only works when attached to an AHolodeckAgent. 
+The numpy array it returns looks like this: ```[X,Y,Z]```
+To access it from the python binding, add "LocationSensor" to the state_sensors. 
+
 ## UOrientationSensor
 UOrientationSensor gets the forward, right, and up vector for whatever element it is attached to.
 MUST be attached to a static mesh.
@@ -122,3 +132,11 @@ To access this sensor from python, add "PressureSensor" to the state_sensors.
 Gets the position of each bone as a quaternion. Can be attached to any skeletal mesh.
 The returned shape is [67, 4] for the android.
 To use in python, add "RelativeSkeletalPositionSensor" to the state_sensors
+
+## URotationSensor
+This sensor returns the current rotation in a numpy array: `[Roll, Pitch, Yaw]`. The measurements are given in radians.
+To access this sensor from the python binding, add "RotationSensor" to the state_sensors. 
+
+## UVelocitySensor
+This sensor returns the velocity of the agent, with coordinate frames respecting the agent, and velocity relative to the world. The measurements are in m/s. The returned numpy array looks like this: `[X,Y,Z]`.
+To access this sensor from the python binding, add "VelocitySensor" to the state_sensors. 
