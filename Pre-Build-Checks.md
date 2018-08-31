@@ -1,6 +1,7 @@
 Before building a binary for use run the following checks:
 
 * Each map is in the project with the appropriate name.
+* Each map has a sky sphere, directional light, and sky light.
 * The correct agent is in each map.
   * The agent has the correct name.
   * The agent has all the correct sensors on it and all the sensors are on.
