@@ -1,3 +1,6 @@
+# This is almost entirely out of date!
+Here be dragons
+
 If you have finished building a world and want to use it from the [python bindings](https://github.com/BYU-PCCL/HolodeckPythonBinding) you can now follow this tutorial to package.
 
 ## Packaging
